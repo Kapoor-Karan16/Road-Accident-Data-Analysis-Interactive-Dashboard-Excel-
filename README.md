@@ -32,6 +32,9 @@ The dashboard includes:
 * Monthly Casualty Trends
 * Interactive Filters for detailed exploration
 
+<img width="1208" height="574" alt="Screenshot 2026-07-01 115739" src="https://github.com/user-attachments/assets/90742823-6f47-4979-869f-1ce91fc5a681" />
+
+
 ---
 
 ## 📈 Key Insights
